@@ -1,0 +1,124 @@
+BIZNOTIFY - BUSINESS MESSAGING PLATFORM
+Complete Documentation and User Guide
+
+1. PLATFORM OVERVIEW
+
+BizNotify is a comprehensive multi-channel business messaging platform that enables organizations to communicate with their customers through SMS, WhatsApp, and Email channels from a single unified dashboard. The platform is designed for businesses of all sizes, from small startups to large enterprises, providing enterprise-grade reliability, security, and scalability. Key features include multi-channel messaging support with SMS, WhatsApp, and Email, 99.9% guaranteed uptime with global infrastructure, end-to-end encryption for all communications, real-time analytics and reporting dashboards, developer-friendly APIs for custom integrations, 24/7 priority support for Professional and Enterprise plans, user-friendly dashboard with intuitive controls, mobile preview for campaign testing, contact management with group organization, campaign scheduling and automation, response management system, and weekly performance reports. The platform serves two main user roles: Regular Users (business customers) and Administrators (platform managers), each with specific permissions and access levels.
+
+2. USER REGISTRATION AND EMAIL VERIFICATION
+
+New users can register for BizNotify by visiting the landing page and clicking the Get Started or Create Account button. The registration form requires Full Name, Organization/Business Name, valid Email Address for Gmail verification, Password meeting security requirements, and Confirm Password. Users must accept the Terms of Service and Privacy Policy before clicking Register. After registration, a verification email is automatically sent to the provided Gmail address. Users must check their Gmail inbox including spam folder for the verification email, click the verification link to activate their account, and upon successful verification, the account becomes active and ready for login. If the verification email is not received, users can check spam/junk folder, click Resend Verification Email on the login page, or contact support through the Contact Us page.
+
+3. LOGIN AND FORGOT PASSWORD
+
+After email verification, users can login by navigating to the Login page, entering their registered email address and password, and clicking the Sign In button. First-time users will be redirected to the Subscription page after login. BizNotify provides a secure password recovery system where users click Forgot Password on the Login page, enter their registered email address, click Send Reset Link, check email for password reset instructions, click the reset link valid for 30 minutes, enter and confirm a new password that must be different from previous passwords and include minimum 8 characters with uppercase, lowercase, number, and special character, then click Reset Password. The system sends email notification when password is changed and users cannot reuse their last 3 passwords.
+
+4. SUBSCRIPTION PLANS AND PAYMENT
+
+BizNotify operates on a subscription-based model. After registration and email verification, users must select and purchase a subscription plan before accessing any application features. Without an active subscription, the application cannot be used.
+
+Starter Plan at $49 per month or $490 per year includes 5,000 messages per month, Email and SMS channels, basic analytics dashboard, email support with 48-hour response time, 1 team member account, 500 contacts storage, standard templates, and monthly reports.
+
+Professional Plan at $149 per month or $1,490 per year includes 25,000 messages per month, all messaging channels including SMS, WhatsApp, and Email, advanced analytics with custom reports, priority support with 12-hour response time, 5 team member accounts, API access for integrations, custom message templates, 5,000 contacts storage, weekly reports, mobile preview feature, advanced scheduling capabilities, and response management tools.
+
+Enterprise Plan with custom pricing includes unlimited messages, all channels plus custom channel integration, enterprise-grade analytics, dedicated account manager, unlimited team members, advanced API with webhooks, SLA guarantee with 99.99% uptime, custom integrations, unlimited contacts storage, real-time reports, priority feature requests, white-labeling options, and custom security compliance.
+
+The subscription process requires users to compare available plans and features on the Subscription page, select desired plan by clicking Choose Plan, review plan details and pricing, enter payment information including credit card, debit card, or other accepted payment methods, confirm purchase, and upon successful payment, gain immediate access to all plan features. Users can upgrade or downgrade plans anytime from the Subscription page in their dashboard. Plan changes take effect at the start of the next billing cycle.
+
+5. USER DASHBOARD
+
+After purchasing a subscription, users are redirected to their personal dashboard. The dashboard serves as the central hub for all messaging activities and displays real-time statistics including total messages sent this month, delivery success rate percentage, active campaigns count, total contacts count, response rate percentage, and weekly performance overview. The dashboard also shows quick action buttons for Create New Campaign, Add Contacts, View Reports, and Check Responses. A sidebar navigation provides access to all features including Dashboard, Contacts, Campaigns, Schedules, Responses, Reports, Subscription, and Settings.
+
+6. CONTACT MANAGEMENT
+
+The Contacts section allows users to build and manage their audience database. Users can add individual contacts by clicking Add Contact and filling in required fields including contact name, phone number for SMS and WhatsApp, email address for email campaigns, additional notes, and assign to group if desired. Users can also import multiple contacts simultaneously by uploading CSV files. The CSV file must follow the required format with columns for Name, Phone, Email, and optional Notes. Users can create contact groups for organized targeting by clicking Create Group, naming the group, adding description, and selecting contacts to include. Contact groups can be edited, merged, or deleted as needed. The system validates phone numbers and email addresses upon entry.
+
+7. CAMPAIGN CREATION AND MANAGEMENT
+
+The Campaigns feature allows users to create, manage, and send messages to their audience. To create a new campaign, users click Create Campaign, select the messaging channel (SMS, WhatsApp, Email, or Multi-channel), compose the message with optional media attachments like images or documents, choose the target audience from individual contacts or contact groups, preview the message on mobile simulator to see exactly how customers will view it, then either save as draft for later editing or send immediately. Users can also schedule campaigns for future delivery. Campaign statuses include Draft, Scheduled, Sending, Sent, and Failed. Users can view detailed campaign performance including delivery rate, open rate, click rate, and response rate. Failed deliveries are logged with reasons for troubleshooting.
+
+8. CAMPAIGN SCHEDULING
+
+The Schedules feature enables users to automate future campaign delivery. Users create a schedule by selecting Create Schedule, choosing a future date and time in AM/PM format, selecting the target audience from contacts or groups, composing the message content, attaching media if needed, and saving the schedule. When the scheduled time arrives, BizNotify automatically creates and processes the campaign without any manual intervention. Users can view all scheduled campaigns in the Schedules page, edit schedule details before execution, cancel schedules if needed, and see schedule status including Pending, Processing, Completed, or Cancelled. The mobile preview feature is available on the Schedule page to preview how scheduled messages will appear to customers on mobile devices.
+
+9. MOBILE PREVIEW FEATURE
+
+The mobile preview feature allows users to see exactly how their messages will appear on customers' mobile devices. Available on both Campaign and Schedule pages, users can click Preview on Mobile, view the message in a simulated mobile phone interface, see how media attachments display, verify formatting and appearance, check message length and truncation, and ensure links and buttons function correctly. The preview simulates both iOS and Android device displays and shows different screen sizes for comprehensive testing.
+
+10. RESPONSE MANAGEMENT
+
+The Responses section enables users to manage and reply to customer messages received through campaigns. Users can view all customer responses in a threaded conversation view, see which campaign generated each response, view customer contact details, reply directly from the platform, mark responses as read, unread, or archived, and track response history with individual contacts. The system provides real-time notifications when new responses arrive and shows response metrics including average response time and response rate.
+
+11. WEEKLY REPORTS AND ANALYTICS
+
+The Reports section provides comprehensive performance analytics. Weekly reports are automatically generated and include total messages sent, delivery success rate, open rates, click-through rates, response rates, campaign performance comparisons, channel-wise breakdown of performance, cost analysis and ROI metrics, top performing campaigns, and areas for improvement. Reports can be viewed on screen, downloaded as PDF, exported as CSV for further analysis, or scheduled for automatic email delivery to team members.
+
+12. SUBSCRIPTION UPGRADE AND MANAGEMENT
+
+Users can manage their subscription from the Subscription page accessible through the dashboard sidebar. Features include viewing current plan details and usage statistics, comparing available plans side by side, upgrading to higher tier plans with immediate access to new features, downgrading plans with changes effective next billing cycle, updating payment method information, viewing billing history and invoices, and downloading receipts. The system sends email notifications for successful payments, failed payments with instructions to update payment method, upcoming renewals reminders, and plan change confirmations.
+
+13. USER SETTINGS
+
+The Settings section allows users to manage their account and platform preferences. Profile Settings include updating full name, organization name, profile picture, contact email, and phone number. Password Change requires entering current password, new password meeting security requirements, and confirmation of new password. Platform Details include default messaging channel preference, notification preferences for email and in-app alerts, time zone settings for scheduling, language preferences, and message signature customization. Users can also manage connected integrations and API keys if on Professional or Enterprise plans.
+
+14. CONTACT US PAGE
+
+The Contact Us page on the landing website allows anyone to reach out to the BizNotify team. Visitors can fill in their name, email address, subject category from dropdown options including General Inquiry, Technical Support, Billing Question, Feature Request, and Partnership Opportunity, write their detailed message, and submit. The system sends automatic confirmation email to the sender and notifications to platform administrators for response. Common response time expectations are within 24-48 hours for general inquiries and within 12 hours for priority support plan holders.
+
+15. ADMINISTRATOR ROLE AND CAPABILITIES
+
+Administrators have elevated access to manage the entire BizNotify platform. Admins login through the same login page but are redirected to the admin dashboard at /admin path. The admin dashboard provides platform-wide analytics and management tools.
+
+16. ADMIN USER MANAGEMENT
+
+The User Management section enables administrators to oversee all platform users. Features include viewing complete list of all registered users with details including name, email, organization, subscription plan, registration date, last login date, and account status, searching and filtering users by various criteria, viewing individual user details and activity history, toggling user status between Active and Inactive to enable or disable account access, sending password reset emails to users, viewing user subscription details and payment history, and exporting user data for reporting purposes. Inactive users cannot login or use any platform features until reactivated by an admin.
+
+17. ADMIN SUBSCRIPTION PLAN MANAGEMENT
+
+Administrators can manage subscription plans through the Subscription Management section. Capabilities include viewing all current subscription plans with their details and pricing, creating new subscription plans by defining plan name, pricing monthly and yearly, message limits, included features list, team member limits, contact storage limits, support level, and other plan-specific attributes, editing existing plans to update features, pricing, or limits, deleting plans that are no longer offered with the requirement that no active users are on the plan, viewing number of active subscribers per plan, and managing promotional offers and discount codes. Changes to plan details immediately reflect on the Subscription page visible to users.
+
+18. ADMIN RESPONSE TO CONTACT MESSAGES
+
+Administrators manage all inquiries received through the Contact Us page. The admin dashboard shows notifications for new contact messages. Admins can view all contact form submissions in a dedicated inbox, see message details including sender name, email, subject, message content, and submission date, filter messages by status including New, In Progress, Resolved, and Archived, reply directly from the admin panel with responses sent to the sender's email, mark messages as resolved after addressing, add internal notes visible only to other admins, and track response metrics including average response time and resolution rate.
+
+19. ADMIN SETTINGS
+
+Administrator Settings include Profile Management for updating admin name, email, and profile picture, Password Change with enhanced security requirements, Platform Configuration including setting global platform name and branding, configuring default messaging limits per plan, managing API rate limits, setting up email templates for automated communications including welcome emails, verification emails, and notification emails, configuring security settings including session timeout duration and IP whitelisting, managing integration settings and webhook URLs, and viewing audit logs of all administrative actions.
+
+20. SECURITY AND COMPLIANCE
+
+BizNotify implements comprehensive security measures to protect user data and ensure platform integrity. Security features include end-to-end encryption for all messages, 256-bit SSL/TLS encryption for data in transit, encrypted storage for data at rest, regular security audits and penetration testing, GDPR compliance for data protection, SOC 2 Type II certification, role-based access control for users and admins, two-factor authentication available, session management with automatic timeout, IP-based access restrictions, audit logging of all system activities, regular automated backups, and disaster recovery protocols.
+
+21. PLATFORM INTEGRATIONS AND API
+
+BizNotify provides API access for Professional and Enterprise plan subscribers. The RESTful API enables programmatic access to platform features including sending messages programmatically, managing contacts via API, retrieving campaign analytics, automating campaign creation, webhook notifications for events, custom integration development, and third-party tool connections. API documentation is available for developers with authentication details, endpoint references, request and response examples, rate limiting information, and error handling guidelines.
+
+22. TROUBLESHOOTING AND SUPPORT
+
+Common issues and solutions include verification email not received where users should check spam folder and click resend option, login issues where users should verify email is verified and password is correct using forgot password if needed, campaign sending failures where users should check contact details validity and sufficient message balance, payment failures where users should verify payment method and contact bank if needed, and CSV import errors where users should ensure correct file format and check for invalid entries. Support channels include Contact Us page on the website, email support at support@biznotify.com, priority phone support for Professional and Enterprise plans, in-app chat support, and comprehensive knowledge base and user manual documentation. Support hours are 24/7 for critical issues on all plans, priority support with 12-hour response for Professional plan, email support with 48-hour response for Starter plan, and dedicated account manager for Enterprise plan.
+
+23. GETTING STARTED QUICK GUIDE
+
+Step by step guide for new users: Step 1 - Register account with name, organization, email, and password. Step 2 - Verify email by clicking link sent to your Gmail inbox. Step 3 - Login with verified credentials to access platform. Step 4 - Choose and purchase subscription plan on Subscription page. Step 5 - Start using dashboard and explore features. Step 6 - Add contacts individually or import CSV file. Step 7 - Create contact groups for organized targeting. Step 8 - Create your first campaign by composing message and selecting audience. Step 9 - Preview campaign on mobile simulator. Step 10 - Send campaign immediately or schedule for future delivery. Step 11 - Monitor responses and reply to customers. Step 12 - View weekly reports to analyze performance.
+
+24. FREQUENTLY ASKED QUESTIONS
+
+How do I register and login? Create an account from the Register page with name, organization, email, and password. Verify your email through the Gmail verification link, then use the Login page to sign in with your credentials.
+
+How do I add contacts? Open Contacts in the dashboard to add single contacts manually, import CSV files in bulk, or create reusable contact groups for campaigns and schedules.
+
+How do campaigns work? Campaigns let you compose messages with optional media attachments, choose the audience from contacts or groups, preview on mobile simulator, and either save as draft or send immediately through SMS, WhatsApp, or Email channels.
+
+How does scheduling work? Schedules let you choose a future date and time in AM/PM format, pick the target audience, compose the message, and let BizNotify automatically create and process the campaign when the scheduled time arrives.
+
+Where can I see replies and responses? Use the Responses page to view customer replies in threaded conversations, monitor delivery activity, reply to customers directly from the platform, and track response metrics.
+
+What channels are supported? BizNotify supports WhatsApp Business API, SMS with global coverage, Email campaigns, and multi-channel campaign setups. Mobile previews are available before sending on all channels.
+
+How do I change my subscription plan? Go to the Subscription page from your dashboard sidebar, compare available plans, select your desired plan, confirm the change, and the new plan takes effect at the start of the next billing cycle. Upgrades provide immediate access to new features.
+
+How do I reset my password? Click Forgot Password on the Login page, enter your registered email, check your inbox for the reset link valid for 30 minutes, create a new password meeting security requirements, and login with your new credentials.
+
+What is the mobile preview feature? The mobile preview simulates how your messages will appear on customers' mobile devices. Available on Campaign and Schedule pages, it shows message formatting, media display, and device-specific rendering for both iOS and Android.
+
+How do weekly reports work? Reports are automatically generated every week showing message statistics, delivery rates, response metrics, campaign performance comparisons, channel-wise breakdowns, and ROI analysis. Reports can be viewed online.

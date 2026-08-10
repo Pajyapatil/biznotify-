@@ -1,0 +1,287 @@
+.auth-page {
+  min-height: 100vh;
+  padding: 24px;
+  background:
+    radial-gradient(circle at top left, var(--hero-glow), transparent 32%),
+    linear-gradient(180deg, var(--app-background) 0%, var(--app-background-alt) 100%);
+}
+
+.auth-topbar,
+.auth-layout {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.auth-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.auth-back-link {
+  min-height: 44px;
+}
+
+.auth-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(360px, 430px);
+  gap: 28px;
+  align-items: stretch;
+}
+
+.auth-panel {
+  border-radius: 28px;
+  border: 1px solid var(--surface-border);
+  background: var(--surface-strong);
+  box-shadow: var(--surface-shadow);
+}
+
+.auth-panel-copy {
+  padding: 40px;
+  background:
+    radial-gradient(circle at top right, rgba(59, 130, 246, 0.18), transparent 30%),
+    linear-gradient(180deg, rgba(59, 130, 246, 0.08), transparent 36%),
+    var(--surface-strong);
+}
+
+.auth-panel-copy h1 {
+  margin: 22px 0 18px;
+  max-width: 12ch;
+  font-size: clamp(2.5rem, 5vw, 4.4rem);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+}
+
+.auth-panel-copy p {
+  max-width: 54ch;
+  color: var(--text-secondary);
+  font-size: 1.04rem;
+  line-height: 1.8;
+}
+
+.auth-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.auth-highlights article {
+  padding: 18px;
+  border-radius: 20px;
+  background: var(--surface-soft);
+  border: 1px solid var(--surface-border);
+}
+
+.auth-highlights strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.auth-highlights span,
+.form-message,
+.auth-demo-credentials span {
+  color: var(--text-muted);
+}
+
+.auth-card {
+  padding: 32px;
+}
+
+.auth-card-heading {
+  margin-bottom: 22px;
+}
+
+.auth-card-heading h1 {
+  margin: 16px 0 0;
+  font-size: 2rem;
+}
+
+.input-group {
+  margin-bottom: 16px;
+}
+
+.input-group-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.input-group label {
+  display: block;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.auth-helper-link {
+  color: var(--brand-strong);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 16px;
+  border-radius: 16px;
+  border: 1px solid var(--surface-border);
+  background: var(--input-background);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  border-color: rgba(37, 99, 235, 0.42);
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.12);
+}
+
+.form-message {
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+}
+
+.error-text {
+  color: #dc2626;
+}
+
+.auth-demo-credentials {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 18px;
+  padding: 16px;
+  border-radius: 18px;
+  background: var(--surface-soft);
+  border: 1px solid var(--surface-border);
+}
+
+.auth-submit {
+  width: 100%;
+  min-height: 50px;
+  border: none;
+  border-radius: 16px;
+  font-weight: 700;
+  color: white;
+  background: linear-gradient(135deg, #0ea5e9, #1d4ed8);
+  box-shadow: 0 18px 40px rgba(37, 99, 235, 0.24);
+  cursor: pointer;
+}
+
+.auth-submit:disabled {
+  cursor: wait;
+  opacity: 0.85;
+}
+
+.auth-status-card {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 18px;
+  padding: 16px;
+  border-radius: 18px;
+  background: var(--surface-soft);
+  border: 1px solid var(--surface-border);
+}
+
+.auth-status-card strong {
+  color: var(--text-primary);
+}
+
+.auth-status-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.auth-preview-link {
+  color: var(--brand-strong);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.register-text {
+  margin-top: 18px;
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.register-text a {
+  color: var(--brand-strong);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+@media (max-width: 980px) {
+  .auth-layout,
+  .auth-highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-panel-copy h1 {
+    max-width: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .auth-page {
+    padding: 18px;
+  }
+
+  .auth-topbar {
+    margin-bottom: 20px;
+  }
+
+  .auth-panel-copy,
+  .auth-card {
+    padding: 24px;
+    border-radius: 24px;
+  }
+}
+
+.section-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: white;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+}
+
+/* ── Add these rules to your existing Login.css ───────────────────────────── */
+
+/* Inline resend button shown inside the error message box on the Login page */
+.resend-inline-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+  padding: 6px 14px;
+  background: transparent;
+  border: 1.5px solid currentColor;
+  border-radius: 6px;
+  color: inherit;          /* inherits the error colour from .error-text */
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, opacity 0.15s;
+}
+
+.resend-inline-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.resend-inline-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

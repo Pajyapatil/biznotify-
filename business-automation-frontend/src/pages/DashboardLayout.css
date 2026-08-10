@@ -1,0 +1,369 @@
+/* DashboardLayout.css - Fixed Sidebar and Layout */
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--app-background);
+  color: var(--text-primary);
+}
+
+.menu-toggle,
+.sidebar-backdrop {
+  display: none;
+}
+
+.sidebar {
+  width: 280px;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  left: 0;
+  padding: 24px 16px;
+  color: #dbeafe;
+  background:
+    linear-gradient(180deg, rgba(14, 165, 233, 0.18), transparent 26%),
+    linear-gradient(180deg, #0b1730 0%, #102852 100%);
+  box-shadow: inset -1px 0 0 rgba(191, 219, 254, 0.08);
+  overflow-y: auto;
+  overflow-x: hidden;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: rgba(191, 219, 254, 0.2);
+  border-radius: 3px;
+}
+
+.logo-wrap {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 32px;
+  padding: 8px 4px;
+}
+
+.logo-mark {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: white;
+  background: linear-gradient(145deg, #38bdf8, #1d4ed8);
+}
+
+.logo-wrap h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: white;
+}
+
+.logo-wrap p {
+  margin: 0;
+  color: rgba(219, 234, 254, 0.68);
+  font-size: 0.8rem;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: rgba(219, 234, 254, 0.78);
+  text-decoration: none;
+  padding: 14px 16px;
+  border-radius: 14px;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.sidebar a svg {
+  width: 22px;
+  font-size: 1.1rem;
+}
+
+.sidebar a span {
+  flex: 1;
+}
+
+.sidebar a.active {
+  color: white;
+  background: rgba(59, 130, 246, 0.24);
+  border: 1px solid rgba(191, 219, 254, 0.16);
+  font-weight: 600;
+}
+
+.sidebar a:hover:not(.active) {
+  color: white;
+  background: rgba(59, 130, 246, 0.12);
+}
+
+.nav-badge {
+  margin-left: auto;
+  background: #ef4444;
+  color: white;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  min-width: 20px;
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* ── Lock icon — shown only while subscription is inactive ─────────────── */
+.nav-lock-icon {
+  margin-left: auto;       /* pushes to the far right of the flex row     */
+  font-size: 0.68rem;
+  opacity: 0.5;
+  color: rgba(219, 234, 254, 0.6);
+  flex-shrink: 0;
+  transition: opacity 0.2s ease;
+}
+
+/* Dim the whole link row when locked */
+.nav-item-locked {
+  opacity: 0.52;
+}
+
+/* On hover reveal the lock a bit more to hint the user */
+.nav-item-locked:hover .nav-lock-icon {
+  opacity: 1;
+}
+
+/* ───────────────────────────────────────────────────────────────────────── */
+
+.content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: var(--app-background);
+}
+
+.topbar {
+  min-height: 72px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 24px;
+  border-bottom: 1px solid var(--divider);
+  background: var(--surface-strong);
+  backdrop-filter: blur(12px);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.topbar-user {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin-right: 8px;
+}
+
+.topbar-user strong {
+  color: var(--text-primary);
+  font-size: 0.95rem;
+}
+
+.topbar-user span {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: capitalize;
+}
+
+.theme-toggle {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  border: 1px solid var(--surface-border);
+  background: var(--surface-soft);
+  color: var(--text-primary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--surface-border);
+}
+
+.profile {
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(145deg, #38bdf8, #1d4ed8);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1rem;
+  transition: transform 0.2s ease;
+}
+
+.avatar:hover {
+  transform: scale(1.05);
+}
+
+.dropdown {
+  position: absolute;
+  right: 0;
+  top: 55px;
+  background: var(--surface-strong);
+  color: var(--text-primary);
+  padding: 8px;
+  border-radius: 16px;
+  width: 220px;
+  border: 1px solid var(--surface-border);
+  box-shadow: var(--surface-shadow);
+  z-index: 9999;
+  margin-top: 8px;
+}
+
+.dropdown p {
+  padding: 10px 12px;
+  margin: 0;
+  cursor: pointer;
+  border-radius: 10px;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.dropdown p:first-child {
+  color: var(--text-primary);
+  font-weight: 500;
+  cursor: default;
+  border-bottom: 1px solid var(--divider);
+  margin-bottom: 4px;
+  padding-bottom: 12px;
+  word-break: break-all;
+}
+
+.dropdown p:last-child:hover {
+  background: rgba(239, 68, 68, 0.1);
+  color: #ef4444;
+}
+
+.page {
+  flex: 1;
+  padding: 24px;
+  background: var(--app-background);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .menu-toggle {
+    position: fixed;
+    top: 14px;
+    left: 14px;
+    z-index: 130;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--surface-border);
+    border-radius: 12px;
+    background: var(--surface-strong);
+    color: var(--text-primary);
+    box-shadow: var(--surface-shadow);
+    cursor: pointer;
+  }
+
+  .sidebar-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 90;
+    display: block;
+    border: 0;
+    background: rgba(15, 23, 42, 0.42);
+    cursor: pointer;
+  }
+
+  .sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: min(82vw, 300px);
+    height: 100vh;
+    padding: 72px 16px 18px;
+    transform: translateX(-105%);
+    transition: transform 0.22s ease;
+    box-shadow: 18px 0 34px rgba(15, 23, 42, 0.24);
+  }
+
+  .sidebar.sidebar-open {
+    transform: translateX(0);
+  }
+
+  .sidebar a {
+    justify-content: flex-start;
+  }
+
+  .nav-badge {
+    margin-left: 8px;
+  }
+
+  /* On mobile grid layout the lock sits after the label — keep it small */
+  .nav-lock-icon {
+    margin-left: 4px;
+  }
+
+  .topbar {
+    padding-left: 72px;
+  }
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding: 16px;
+  }
+
+  .topbar {
+    padding: 8px 16px;
+  }
+
+  .topbar-user {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .sidebar {
+    width: min(88vw, 290px);
+  }
+
+  .logo-wrap h2 {
+    font-size: 1.1rem;
+  }
+}

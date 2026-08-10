@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Environment & Secret files
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+!.env.example
+
+# Build & Output directories
+dist/
+dist-ssr/
+build/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Test & Temporary files
+.chrome-test/
+*.tmp
+
+# Editor directories and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
