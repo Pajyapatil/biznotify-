@@ -1,4 +1,5 @@
 import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-dom";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import DashboardLayout from "./pages/DashboardLayout";
 import AdminDashboard from "./pages/Admin/AdminDashboard";
 import SubscriptionAdmin from "./pages/Admin/SubscriptionAdmin";
@@ -146,6 +147,7 @@ function App() {
         {/* Catch-all */}
         <Route path="*" element={<Navigate to="/login" replace />} />
       </Routes>
+      <SpeedInsights />
     </Router>
   );
 }
