@@ -1,4 +1,5 @@
 import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-dom";
+import { Analytics } from "@vercel/analytics/react";
 import DashboardLayout from "./pages/DashboardLayout";
 import AdminDashboard from "./pages/Admin/AdminDashboard";
 import SubscriptionAdmin from "./pages/Admin/SubscriptionAdmin";
@@ -87,66 +88,69 @@ const PublicRoute = ({ children }) => {
 // ── App ───────────────────────────────────────────────────────────────────────
 function App() {
   return (
-    <Router>
-      <Routes>
-        {/* Public pages */}
-        <Route path="/" element={<LandingPage />} />
-        <Route path="/contact" element={<ContactUs />} />
-        <Route path="/verify-email/:token" element={<VerifyEmail />} />
+    <>
+      <Router>
+        <Routes>
+          {/* Public pages */}
+          <Route path="/" element={<LandingPage />} />
+          <Route path="/contact" element={<ContactUs />} />
+          <Route path="/verify-email/:token" element={<VerifyEmail />} />
 
-        <Route path="/login" element={<PublicRoute><Login /></PublicRoute>} />
-        <Route path="/register" element={<PublicRoute><Register /></PublicRoute>} />
-        <Route path="/forgot-password" element={<PublicRoute><ForgotPassword /></PublicRoute>} />
-        <Route path="/reset-password/:token" element={<PublicRoute><ResetPassword /></PublicRoute>} />
+          <Route path="/login" element={<PublicRoute><Login /></PublicRoute>} />
+          <Route path="/register" element={<PublicRoute><Register /></PublicRoute>} />
+          <Route path="/forgot-password" element={<PublicRoute><ForgotPassword /></PublicRoute>} />
+          <Route path="/reset-password/:token" element={<PublicRoute><ResetPassword /></PublicRoute>} />
 
-        {/* ── User dashboard ── */}
-        <Route
-          path="/dashboard"
-          element={
-            <ProtectedRoute>
-              <DashboardLayout />
-            </ProtectedRoute>
-          }
-        >
-          {/*
-            /dashboard/subscription is always accessible to logged-in users
-            so they can purchase a plan even before they have one.
-          */}
-          <Route path="subscription" element={<SubscriptionUser />} />
+          {/* ── User dashboard ── */}
+          <Route
+            path="/dashboard"
+            element={
+              <ProtectedRoute>
+                <DashboardLayout />
+              </ProtectedRoute>
+            }
+          >
+            {/*
+              /dashboard/subscription is always accessible to logged-in users
+              so they can purchase a plan even before they have one.
+            */}
+            <Route path="subscription" element={<SubscriptionUser />} />
 
-          {/*
-            All other dashboard routes require an active subscription.
-            SubscriptionRoute redirects back to /dashboard/subscription
-            if subscriptionStatus !== "active".
-          */}
-          <Route index element={<SubscriptionRoute><Dashboard /></SubscriptionRoute>} />
-          <Route path="contacts"  element={<SubscriptionRoute><Contacts /></SubscriptionRoute>} />
-          <Route path="campaigns" element={<SubscriptionRoute><Campaigns /></SubscriptionRoute>} />
-          <Route path="schedule"  element={<SubscriptionRoute><Schedule /></SubscriptionRoute>} />
-          <Route path="reports"   element={<SubscriptionRoute><Reports /></SubscriptionRoute>} />
-          <Route path="responses" element={<SubscriptionRoute><Responses /></SubscriptionRoute>} />
-          <Route path="settings"  element={<SubscriptionRoute><Settings /></SubscriptionRoute>} />
-        </Route>
+            {/*
+              All other dashboard routes require an active subscription.
+              SubscriptionRoute redirects back to /dashboard/subscription
+              if subscriptionStatus !== "active".
+            */}
+            <Route index element={<SubscriptionRoute><Dashboard /></SubscriptionRoute>} />
+            <Route path="contacts"  element={<SubscriptionRoute><Contacts /></SubscriptionRoute>} />
+            <Route path="campaigns" element={<SubscriptionRoute><Campaigns /></SubscriptionRoute>} />
+            <Route path="schedule"  element={<SubscriptionRoute><Schedule /></SubscriptionRoute>} />
+            <Route path="reports"   element={<SubscriptionRoute><Reports /></SubscriptionRoute>} />
+            <Route path="responses" element={<SubscriptionRoute><Responses /></SubscriptionRoute>} />
+            <Route path="settings"  element={<SubscriptionRoute><Settings /></SubscriptionRoute>} />
+          </Route>
 
-        {/* ── Admin dashboard (no subscription gate) ── */}
-        <Route
-          path="/admin"
-          element={
-            <ProtectedRoute adminOnly={true}>
-              <DashboardLayout />
-            </ProtectedRoute>
-          }
-        >
-          <Route index element={<AdminDashboard />} />
-          <Route path="subscription" element={<SubscriptionAdmin />} />
-          <Route path="notifications" element={<Notifications />} />
-          <Route path="settings" element={<AdminSettings />} />
-        </Route>
+          {/* ── Admin dashboard (no subscription gate) ── */}
+          <Route
+            path="/admin"
+            element={
+              <ProtectedRoute adminOnly={true}>
+                <DashboardLayout />
+              </ProtectedRoute>
+            }
+          >
+            <Route index element={<AdminDashboard />} />
+            <Route path="subscription" element={<SubscriptionAdmin />} />
+            <Route path="notifications" element={<Notifications />} />
+            <Route path="settings" element={<AdminSettings />} />
+          </Route>
 
-        {/* Catch-all */}
-        <Route path="*" element={<Navigate to="/login" replace />} />
-      </Routes>
-    </Router>
+          {/* Catch-all */}
+          <Route path="*" element={<Navigate to="/login" replace />} />
+        </Routes>
+      </Router>
+      <Analytics />
+    </>
   );
 }
 
